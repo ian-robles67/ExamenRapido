@@ -1,0 +1,12 @@
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\bin\Debug\ExamenRapido25113.exe.config
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\bin\Debug\ExamenRapido25113.exe
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\bin\Debug\ExamenRapido25113.pdb
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\bin\Debug\ExamenRapido25113.xml
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.vbprojAssemblyReference.cache
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.Form1.resources
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.Resources.resources
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.vbproj.GenerateResource.cache
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.vbproj.CoreCompileInputs.cache
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.exe
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.xml
+C:\IAN 25113\ExamenRapido25113\ExamenRapido25113\obj\Debug\ExamenRapido25113.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36617.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ExamenRapido25113", "ExamenRapido25113\ExamenRapido25113.vbproj", "{DEE9E5C1-74A3-4538-A9FA-2D778A0FACA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DEE9E5C1-74A3-4538-A9FA-2D778A0FACA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEE9E5C1-74A3-4538-A9FA-2D778A0FACA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEE9E5C1-74A3-4538-A9FA-2D778A0FACA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEE9E5C1-74A3-4538-A9FA-2D778A0FACA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0BFA01E-83B7-43DC-A9AD-FA84C358A929}
+	EndGlobalSection
+EndGlobal
